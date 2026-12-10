@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://samuel-tb.github.io/Projeto-FlappyBird/"><strong>▶ Jogar agora</strong></a>
+</p>
+
+<p align="center">
   <img src="imagens/screenshot.png" alt="Captura de tela do jogo" width="720">
 </p>
 
@@ -33,6 +37,13 @@ Passe entre os canos sem encostar neles nem no chão. Cada cano ultrapassado val
 
 ## Como rodar
 
+### Online
+
+Jogue direto no navegador pelo GitHub Pages:
+**https://samuel-tb.github.io/Projeto-FlappyBird/**
+
+### Localmente
+
 Não precisa instalar nada.
 
 ```bash
@@ -42,7 +53,7 @@ cd Projeto-FlappyBird
 
 Depois é só abrir o `index.html` no navegador.
 
-## ⚙️ Ajustando o jogo
+## Ajustando o jogo
 
 Todas as configurações ficam no objeto `CONFIG`, no topo de [`js/flappy.js`](js/flappy.js):
 
